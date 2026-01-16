@@ -1,0 +1,62 @@
+{
+  "name": "v2raysignted",
+  "version": "1.0.0",
+  "description": "A modern, secure VPN client with support for V2Ray, Xray, Trojan, Shadowsocks, and WireGuard",
+  "main": "src/gui/tauri/src/main.rs",
+  "scripts": {
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "build:windows": "tauri build --target x86_64-pc-windows-msvc",
+    "build:macos": "tauri build --target x86_64-apple-darwin",
+    "build:linux": "tauri build --target x86_64-unknown-linux-gnu",
+    "lint": "eslint src/gui/tauri/src --ext .js,.vue",
+    "test": "jest",
+    "test:unit": "jest --testPathPattern=unit",
+    "test:integration": "jest --testPathPattern=integration"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^1.2.0",
+    "vue": "^3.2.45",
+    "vue-router": "^4.1.6",
+    "pinia": "^2.0.28"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^1.2.2",
+    "@vue/cli-plugin-babel": "^5.0.8",
+    "@vue/cli-plugin-eslint": "^5.0.8",
+    "@vue/cli-service": "^5.0.8",
+    "@vue/compiler-sfc": "^3.2.45",
+    "babel-eslint": "^10.1.0",
+    "eslint": "^8.29.0",
+    "eslint-plugin-vue": "^9.8.0",
+    "jest": "^29.3.1",
+    "tailwindcss": "^3.2.4",
+    "vue-jest": "^5.0.0-alpha.10"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not ie 11"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/v2raysignted/v2raysignted.git"
+  },
+  "keywords": [
+    "vpn",
+    "v2ray",
+    "xray",
+    "trojan",
+    "shadowsocks",
+    "wireguard",
+    "tauri",
+    "vue",
+    "security"
+  ],
+  "author": "V2raySignted Team",
+  "license": "GPL-3.0",
+  "bugs": {
+    "url": "https://github.com/v2raysignted/v2raysignted/issues"
+  },
+  "homepage": "https://github.com/v2raysignted/v2raysignted#readme"
+}
